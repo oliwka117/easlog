@@ -1,0 +1,6 @@
+                                easlog
+
+easlog is a lightweight Python library designed for easy and fast logging.
+It allows developers to quickly set up logging with minimal configuration,
+supporting multiple log levels and flexible output options. With easlog,
+you can efficiently track events, errors, and important information in your applications.
